@@ -8,11 +8,8 @@ on:
   schedule:
     - cron: "17 * * * *"
 
-permissions:
-  contents: write
-  pages: write
-  id-token: write
-  actions: write
+# Nothing by default: each job asks only for what it uses.
+permissions: {}
 
 concurrency:
   group: pages
@@ -21,6 +18,11 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+
+    # contents: commit rates.json. actions: keep the hourly schedule switched on.
+    permissions:
+      contents: write
+      actions: write
 
     steps:
 
