@@ -904,8 +904,8 @@
    "source": "market"
   },
   "WST": {
-   "buying": 4.18445058,
-   "selling": 4.18445058,
+   "buying": 4.18550142,
+   "selling": 4.18550142,
    "source": "market"
   },
   "XAF": {
@@ -999,5 +999,5 @@
    "source": "market"
   }
  },
- "updated_at": "2026-12-20T13:29:44+00:00"
+ "updated_at": "2026-12-20T22:31:24+00:00"
 }
