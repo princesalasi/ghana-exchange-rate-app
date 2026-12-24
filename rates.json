@@ -4,68 +4,68 @@
  "market_source": "frankfurter",
  "rates": {
   "AAVE": {
-   "buying": 1098.78035381,
-   "selling": 1098.78035381,
+   "buying": 1099.84382218,
+   "selling": 1099.84382218,
    "source": "market"
   },
   "ADA": {
-   "buying": 1.5188566,
-   "selling": 1.5188566,
+   "buying": 1.52033447,
+   "selling": 1.52033447,
    "source": "market"
   },
   "AED": {
-   "buying": 3.24770225,
-   "selling": 3.24770225,
+   "buying": 3.25086961,
+   "selling": 3.25086961,
    "source": "market"
   },
   "AFN": {
-   "buying": 0.17732068,
-   "selling": 0.17732068,
+   "buying": 0.1775915,
+   "selling": 0.1775915,
    "source": "market"
   },
   "ALGO": {
-   "buying": 1.29836406,
-   "selling": 1.29836406,
+   "buying": 1.29962961,
+   "selling": 1.29962961,
    "source": "market"
   },
   "ALL": {
-   "buying": 0.14249683,
-   "selling": 0.14249683,
+   "buying": 0.14256387,
+   "selling": 0.14256387,
    "source": "market"
   },
   "AMD": {
-   "buying": 0.03334445,
-   "selling": 0.03334445,
+   "buying": 0.03342805,
+   "selling": 0.03342805,
    "source": "market"
   },
   "ANG": {
-   "buying": 6.66311301,
-   "selling": 6.66311301,
+   "buying": 6.66977923,
+   "selling": 6.66977923,
    "source": "market"
   },
   "AOA": {
-   "buying": 0.01297808,
-   "selling": 0.01297808,
+   "buying": 0.01299072,
+   "selling": 0.01299072,
    "source": "market"
   },
   "APT": {
-   "buying": 4.13018338,
-   "selling": 4.13018338,
+   "buying": 4.13428146,
+   "selling": 4.13428146,
    "source": "market"
   },
   "ARB": {
-   "buying": 1.27993447,
-   "selling": 1.27993447,
+   "buying": 1.28118074,
+   "selling": 1.28118074,
    "source": "market"
   },
   "ARS": {
-   "buying": 0.00732547,
-   "selling": 0.00732547,
+   "buying": 0.00733245,
+   "selling": 0.00733245,
    "source": "market"
   },
   "ATOM": {
-   "buying": 11.35292849,
-   "selling": 11.35292849,
+   "buying": 11.36402377,
+   "selling": 11.36402377,
    "source": "market"
   },
   "AUD": {
@@ -74,103 +74,103 @@
    "source": "bog"
   },
   "AVAX": {
-   "buying": 69.45409085,
-   "selling": 69.45409085,
+   "buying": 69.52652437,
+   "selling": 69.52652437,
    "source": "market"
   },
   "AWG": {
-   "buying": 6.66266907,
-   "selling": 6.66266907,
+   "buying": 6.66888963,
+   "selling": 6.66888963,
    "source": "market"
   },
   "AXS": {
-   "buying": 6.26998558,
-   "selling": 6.26998558,
+   "buying": 6.27588804,
+   "selling": 6.27588804,
    "source": "market"
   },
   "AZN": {
-   "buying": 7.01557458,
-   "selling": 7.01557458,
+   "buying": 7.02247191,
+   "selling": 7.02247191,
    "source": "market"
   },
   "BAM": {
-   "buying": 6.51975486,
-   "selling": 6.51975486,
+   "buying": 6.52358275,
+   "selling": 6.52358275,
    "source": "market"
   },
   "BBD": {
-   "buying": 5.96374046,
-   "selling": 5.96374046,
+   "buying": 5.96943649,
+   "selling": 5.96943649,
    "source": "market"
   },
   "BCH": {
-   "buying": 2133.78854156,
-   "selling": 2133.78854156,
+   "buying": 2151.78705915,
+   "selling": 2151.78705915,
    "source": "market"
   },
   "BDT": {
-   "buying": 0.09539891,
-   "selling": 0.09539891,
+   "buying": 0.09548545,
+   "selling": 0.09548545,
    "source": "market"
   },
   "BHD": {
-   "buying": 31.72186271,
-   "selling": 31.72186271,
+   "buying": 31.75308799,
+   "selling": 31.75308799,
    "source": "market"
   },
   "BIF": {
-   "buying": 0.0039521,
-   "selling": 0.0039521,
+   "buying": 0.00395632,
+   "selling": 0.00395632,
    "source": "market"
   },
   "BMD": {
-   "buying": 11.92733865,
-   "selling": 11.92733865,
+   "buying": 11.93901551,
+   "selling": 11.93901551,
    "source": "market"
   },
   "BND": {
-   "buying": 9.16758343,
-   "selling": 9.16758343,
+   "buying": 9.17852226,
+   "selling": 9.17852226,
    "source": "market"
   },
   "BOB": {
-   "buying": 1.02094989,
-   "selling": 1.02094989,
+   "buying": 1.02263082,
+   "selling": 1.02263082,
    "source": "market"
   },
   "BRL": {
-   "buying": 2.1071263,
-   "selling": 2.1071263,
+   "buying": 2.11019435,
+   "selling": 2.11019435,
    "source": "market"
   },
   "BSD": {
-   "buying": 11.82816048,
-   "selling": 11.82816048,
+   "buying": 11.83964386,
+   "selling": 11.83964386,
    "source": "market"
   },
   "BTC": {
-   "buying": 546806.64916885,
-   "selling": 546806.64916885,
+   "buying": 555154.61055904,
+   "selling": 555154.61055904,
    "source": "market"
   },
   "BTN": {
-   "buying": 0.12871835,
-   "selling": 0.12871835,
+   "buying": 0.12875315,
+   "selling": 0.12875315,
    "source": "market"
   },
   "BWP": {
-   "buying": 0.8336807,
-   "selling": 0.8336807,
+   "buying": 0.83472454,
+   "selling": 0.83472454,
    "source": "market"
   },
   "BYN": {
-   "buying": 3.94632991,
-   "selling": 3.94632991,
+   "buying": 3.95851477,
+   "selling": 3.95851477,
    "source": "market"
   },
   "BZD": {
-   "buying": 5.96374046,
-   "selling": 5.96374046,
+   "buying": 5.96943649,
+   "selling": 5.96943649,
    "source": "market"
   },
   "CAD": {
@@ -179,8 +179,8 @@
    "source": "bog"
   },
   "CDF": {
-   "buying": 0.00519724,
-   "selling": 0.00519724,
+   "buying": 0.0052021,
+   "selling": 0.0052021,
    "source": "market"
   },
   "CHF": {
@@ -189,23 +189,23 @@
    "source": "bog"
   },
   "CHZ": {
-   "buying": 0.07673184,
-   "selling": 0.07673184,
+   "buying": 0.07680669,
+   "selling": 0.07680669,
    "source": "market"
   },
   "CLP": {
-   "buying": 0.01175088,
-   "selling": 0.01175088,
+   "buying": 0.01175503,
+   "selling": 0.01175503,
    "source": "market"
   },
   "CMD": {
-   "buying": 11.92733865,
-   "selling": 11.92733865,
+   "buying": 11.93901551,
+   "selling": 11.93901551,
    "source": "market"
   },
   "CNH": {
-   "buying": 1.77777778,
-   "selling": 1.77777778,
+   "buying": 1.7807219,
+   "selling": 1.7807219,
    "source": "market"
   },
   "CNY": {
@@ -214,38 +214,38 @@
    "source": "bog"
   },
   "COP": {
-   "buying": 0.00343702,
-   "selling": 0.00343702,
+   "buying": 0.00344353,
+   "selling": 0.00344353,
    "source": "market"
   },
   "CRC": {
-   "buying": 0.02688823,
-   "selling": 0.02688823,
+   "buying": 0.02690704,
+   "selling": 0.02690704,
    "source": "market"
   },
   "CRV": {
-   "buying": 1.57763544,
-   "selling": 1.57763544,
+   "buying": 1.57918009,
+   "selling": 1.57918009,
    "source": "market"
   },
   "CUP": {
-   "buying": 0.49696849,
-   "selling": 0.49696849,
+   "buying": 0.49746294,
+   "selling": 0.49746294,
    "source": "market"
   },
   "CVE": {
-   "buying": 0.11566042,
-   "selling": 0.11566042,
+   "buying": 0.11571262,
+   "selling": 0.11571262,
    "source": "market"
   },
   "CZK": {
-   "buying": 0.52126772,
-   "selling": 0.52126772,
+   "buying": 0.52148519,
+   "selling": 0.52148519,
    "source": "market"
   },
   "DJF": {
-   "buying": 0.06718353,
-   "selling": 0.06718353,
+   "buying": 0.06724995,
+   "selling": 0.06724995,
    "source": "market"
   },
   "DKK": {
@@ -254,48 +254,48 @@
    "source": "bog"
   },
   "DOP": {
-   "buying": 0.19488998,
-   "selling": 0.19488998,
+   "buying": 0.19508008,
+   "selling": 0.19508008,
    "source": "market"
   },
   "DOT": {
-   "buying": 6.64540138,
-   "selling": 6.64540138,
+   "buying": 6.6520322,
+   "selling": 6.6520322,
    "source": "market"
   },
   "DZD": {
-   "buying": 0.08500655,
-   "selling": 0.08500655,
+   "buying": 0.08510856,
+   "selling": 0.08510856,
    "source": "market"
   },
   "EGP": {
-   "buying": 0.2214349,
-   "selling": 0.2214349,
+   "buying": 0.22157719,
+   "selling": 0.22157719,
    "source": "market"
   },
   "ENA": {
-   "buying": 1.50172699,
-   "selling": 1.50172699,
+   "buying": 1.50319429,
+   "selling": 1.50319429,
    "source": "market"
   },
   "ERN": {
-   "buying": 0.78573112,
-   "selling": 0.78573112,
+   "buying": 0.78647267,
+   "selling": 0.78647267,
    "source": "market"
   },
   "ETB": {
-   "buying": 0.07373163,
-   "selling": 0.07373163,
+   "buying": 0.0738487,
+   "selling": 0.0738487,
    "source": "market"
   },
   "ETC": {
-   "buying": 58.94141224,
-   "selling": 58.94141224,
+   "buying": 59.000531,
+   "selling": 59.000531,
    "source": "market"
   },
   "ETH": {
-   "buying": 17735.21326594,
-   "selling": 17735.21326594,
+   "buying": 17954.61074404,
+   "selling": 17954.61074404,
    "source": "market"
   },
   "EUR": {
@@ -304,18 +304,18 @@
    "source": "bog"
   },
   "FIL": {
-   "buying": 5.31152069,
-   "selling": 5.31152069,
+   "buying": 5.31660375,
+   "selling": 5.31660375,
    "source": "market"
   },
   "FJD": {
-   "buying": 5.13162621,
-   "selling": 5.13162621,
+   "buying": 5.13795407,
+   "selling": 5.13795407,
    "source": "market"
   },
   "FKP": {
-   "buying": 15.24576168,
-   "selling": 15.24576168,
+   "buying": 15.26018617,
+   "selling": 15.26018617,
    "source": "market"
   },
   "GBP": {
@@ -324,18 +324,18 @@
    "source": "bog"
   },
   "GEL": {
-   "buying": 4.61573967,
-   "selling": 4.61573967,
+   "buying": 4.61979119,
+   "selling": 4.61979119,
    "source": "market"
   },
   "GGP": {
-   "buying": 15.24367007,
-   "selling": 15.24367007,
+   "buying": 15.25413387,
+   "selling": 15.25413387,
    "source": "market"
   },
   "GIP": {
-   "buying": 15.07386192,
-   "selling": 15.07386192,
+   "buying": 15.08864579,
+   "selling": 15.08864579,
    "source": "market"
   },
   "GMD": {
@@ -344,98 +344,98 @@
    "source": "bog"
   },
   "GNF": {
-   "buying": 0.0013297,
-   "selling": 0.0013297,
+   "buying": 0.00133076,
+   "selling": 0.00133076,
    "source": "market"
   },
   "GTQ": {
-   "buying": 1.55802069,
-   "selling": 1.55802069,
+   "buying": 1.55952715,
+   "selling": 1.55952715,
    "source": "market"
   },
   "GYD": {
-   "buying": 0.05651218,
-   "selling": 0.05651218,
+   "buying": 0.05656301,
+   "selling": 0.05656301,
    "source": "market"
   },
   "HBAR": {
-   "buying": 0.54282923,
-   "selling": 0.54282923,
+   "buying": 0.54336014,
+   "selling": 0.54336014,
    "source": "market"
   },
   "HKD": {
-   "buying": 1.52112076,
-   "selling": 1.52112076,
+   "buying": 1.5224176,
+   "selling": 1.5224176,
    "source": "market"
   },
   "HNL": {
-   "buying": 0.44406945,
-   "selling": 0.44406945,
+   "buying": 0.44454323,
+   "selling": 0.44454323,
    "source": "market"
   },
   "HTG": {
-   "buying": 0.09091322,
-   "selling": 0.09091322,
+   "buying": 0.09102743,
+   "selling": 0.09102743,
    "source": "market"
   },
   "HUF": {
-   "buying": 0.03476447,
-   "selling": 0.03476447,
+   "buying": 0.03478019,
+   "selling": 0.03478019,
    "source": "market"
   },
   "ICP": {
-   "buying": 17.04826363,
-   "selling": 17.04826363,
+   "buying": 17.06484642,
+   "selling": 17.06484642,
    "source": "market"
   },
   "IDR": {
-   "buying": 0.00064712,
-   "selling": 0.00064712,
+   "buying": 0.00064782,
+   "selling": 0.00064782,
    "source": "market"
   },
   "ILS": {
-   "buying": 3.5886026,
-   "selling": 3.5886026,
+   "buying": 3.60036004,
+   "selling": 3.60036004,
    "source": "market"
   },
   "IMP": {
-   "buying": 15.24367007,
-   "selling": 15.24367007,
+   "buying": 15.25413387,
+   "selling": 15.25413387,
    "source": "market"
   },
   "INR": {
-   "buying": 0.12870841,
-   "selling": 0.12870841,
+   "buying": 0.12875315,
+   "selling": 0.12875315,
    "source": "market"
   },
   "IQD": {
-   "buying": 0.00787836,
-   "selling": 0.00787836,
+   "buying": 0.00788581,
+   "selling": 0.00788581,
    "source": "market"
   },
   "IRR": {
-   "buying": 5.88e-06,
-   "selling": 5.88e-06,
+   "buying": 5.87e-06,
+   "selling": 5.87e-06,
    "source": "market"
   },
   "ISK": {
-   "buying": 0.09379279,
-   "selling": 0.09379279,
+   "buying": 0.09388525,
+   "selling": 0.09388525,
    "source": "market"
   },
   "JEP": {
-   "buying": 15.24367007,
-   "selling": 15.24367007,
+   "buying": 15.25413387,
+   "selling": 15.25413387,
    "source": "market"
   },
   "JMD": {
-   "buying": 0.07554525,
-   "selling": 0.07554525,
+   "buying": 0.07564468,
+   "selling": 0.07564468,
    "source": "market"
   },
   "JOD": {
-   "buying": 16.82283869,
-   "selling": 16.82283869,
+   "buying": 16.83926918,
+   "selling": 16.83926918,
    "source": "market"
   },
   "JPY": {
@@ -444,173 +444,173 @@
    "source": "bog"
   },
   "KES": {
-   "buying": 0.09164895,
-   "selling": 0.09164895,
+   "buying": 0.09179702,
+   "selling": 0.09179702,
    "source": "market"
   },
   "KGS": {
-   "buying": 0.13634566,
-   "selling": 0.13634566,
+   "buying": 0.13647406,
+   "selling": 0.13647406,
    "source": "market"
   },
   "KHR": {
-   "buying": 0.002925,
-   "selling": 0.002925,
+   "buying": 0.00292697,
+   "selling": 0.00292697,
    "source": "market"
   },
   "KMF": {
-   "buying": 0.02588662,
-   "selling": 0.02588662,
+   "buying": 0.02588595,
+   "selling": 0.02588595,
    "source": "market"
   },
   "KPW": {
-   "buying": 0.09174564,
-   "selling": 0.09174564,
+   "buying": 0.09183495,
+   "selling": 0.09183495,
    "source": "market"
   },
   "KRW": {
-   "buying": 0.00891107,
-   "selling": 0.00891107,
+   "buying": 0.0089214,
+   "selling": 0.0089214,
    "source": "market"
   },
   "KWD": {
-   "buying": 38.31711242,
-   "selling": 38.31711242,
+   "buying": 38.35973762,
+   "selling": 38.35973762,
    "source": "market"
   },
   "KYD": {
-   "buying": 14.24663779,
-   "selling": 14.24663779,
+   "buying": 14.26045291,
+   "selling": 14.26045291,
    "source": "market"
   },
   "KZT": {
-   "buying": 0.02575461,
-   "selling": 0.02575461,
+   "buying": 0.02585182,
+   "selling": 0.02585182,
    "source": "market"
   },
   "LAK": {
-   "buying": 0.0005298,
-   "selling": 0.0005298,
+   "buying": 0.0005302,
+   "selling": 0.0005302,
    "source": "market"
   },
   "LBP": {
-   "buying": 0.00013198,
-   "selling": 0.00013198,
+   "buying": 0.00013212,
+   "selling": 0.00013212,
    "source": "market"
   },
   "LINK": {
-   "buying": 91.85266832,
-   "selling": 91.85266832,
+   "buying": 91.93711501,
+   "selling": 91.93711501,
    "source": "market"
   },
   "LKR": {
-   "buying": 0.03579867,
-   "selling": 0.03579867,
+   "buying": 0.03583972,
+   "selling": 0.03583972,
    "source": "market"
   },
   "LRD": {
-   "buying": 0.07398639,
-   "selling": 0.07398639,
+   "buying": 0.07405871,
+   "selling": 0.07405871,
    "source": "market"
   },
   "LSL": {
-   "buying": 0.66934404,
-   "selling": 0.66934404,
+   "buying": 0.67118599,
+   "selling": 0.67118599,
    "source": "market"
   },
   "LTC": {
-   "buying": 501.1526511,
-   "selling": 501.1526511,
+   "buying": 501.30338881,
+   "selling": 501.30338881,
    "source": "market"
   },
   "LYD": {
-   "buying": 1.82295464,
-   "selling": 1.82295464,
+   "buying": 1.82438473,
+   "selling": 1.82438473,
    "source": "market"
   },
   "MAD": {
-   "buying": 1.1543745,
-   "selling": 1.1543745,
+   "buying": 1.15645708,
+   "selling": 1.15645708,
    "source": "market"
   },
   "MANA": {
-   "buying": 0.55349532,
-   "selling": 0.55349532,
+   "buying": 0.55401662,
+   "selling": 0.55401662,
    "source": "market"
   },
   "MDL": {
-   "buying": 0.6355259,
-   "selling": 0.6355259,
+   "buying": 0.63605139,
+   "selling": 0.63605139,
    "source": "market"
   },
   "MGA": {
-   "buying": 0.00257891,
-   "selling": 0.00257891,
+   "buying": 0.00258144,
+   "selling": 0.00258144,
    "source": "market"
   },
   "MKD": {
-   "buying": 0.20700505,
-   "selling": 0.20700505,
+   "buying": 0.20709079,
+   "selling": 0.20709079,
    "source": "market"
   },
   "MMK": {
-   "buying": 0.00568117,
-   "selling": 0.00568117,
+   "buying": 0.00568666,
+   "selling": 0.00568666,
    "source": "market"
   },
   "MNT": {
-   "buying": 0.00329272,
-   "selling": 0.00329272,
+   "buying": 0.00329609,
+   "selling": 0.00329609,
    "source": "market"
   },
   "MOP": {
-   "buying": 1.47682129,
-   "selling": 1.47682129,
+   "buying": 1.47806551,
+   "selling": 1.47806551,
    "source": "market"
   },
   "MRU": {
-   "buying": 0.29129042,
-   "selling": 0.29129042,
+   "buying": 0.29163872,
+   "selling": 0.29163872,
    "source": "market"
   },
   "MUR": {
-   "buying": 0.2512121,
-   "selling": 0.2512121,
+   "buying": 0.25143317,
+   "selling": 0.25143317,
    "source": "market"
   },
   "MVR": {
-   "buying": 0.77232005,
-   "selling": 0.77232005,
+   "buying": 0.7732158,
+   "selling": 0.7732158,
    "source": "market"
   },
   "MWK": {
-   "buying": 0.00687947,
-   "selling": 0.00687947,
+   "buying": 0.00688658,
+   "selling": 0.00688658,
    "source": "market"
   },
   "MXN": {
-   "buying": 0.59662311,
-   "selling": 0.59662311,
+   "buying": 0.59726453,
+   "selling": 0.59726453,
    "source": "market"
   },
   "MYR": {
-   "buying": 2.85787774,
-   "selling": 2.85787774,
+   "buying": 2.86450874,
+   "selling": 2.86450874,
    "source": "market"
   },
   "MZN": {
-   "buying": 0.18720282,
-   "selling": 0.18720282,
+   "buying": 0.18715377,
+   "selling": 0.18715377,
    "source": "market"
   },
   "NAD": {
-   "buying": 0.67001675,
-   "selling": 0.67001675,
+   "buying": 0.67060086,
+   "selling": 0.67060086,
    "source": "market"
   },
   "NEAR": {
-   "buying": 26.34768404,
-   "selling": 26.34768404,
+   "buying": 26.37339452,
+   "selling": 26.37339452,
    "source": "market"
   },
   "NGN": {
@@ -619,8 +619,8 @@
    "source": "bog"
   },
   "NIO": {
-   "buying": 0.32566925,
-   "selling": 0.32566925,
+   "buying": 0.32598774,
+   "selling": 0.32598774,
    "source": "market"
   },
   "NOK": {
@@ -629,8 +629,8 @@
    "source": "bog"
   },
   "NPR": {
-   "buying": 0.08035937,
-   "selling": 0.08035937,
+   "buying": 0.08036389,
+   "selling": 0.08036389,
    "source": "market"
   },
   "NZD": {
@@ -639,98 +639,98 @@
    "source": "bog"
   },
   "OMR": {
-   "buying": 31.02025623,
-   "selling": 31.02025623,
+   "buying": 31.05107902,
+   "selling": 31.05107902,
    "source": "market"
   },
   "ONDO": {
-   "buying": 1.92448328,
-   "selling": 1.92448328,
+   "buying": 1.92633688,
+   "selling": 1.92633688,
    "source": "market"
   },
   "PAB": {
-   "buying": 11.92733865,
-   "selling": 11.92733865,
+   "buying": 11.93901551,
+   "selling": 11.93901551,
    "source": "market"
   },
   "PEN": {
-   "buying": 3.41821911,
-   "selling": 3.41821911,
+   "buying": 3.42114266,
+   "selling": 3.42114266,
    "source": "market"
   },
   "PGK": {
-   "buying": 2.63005628,
-   "selling": 2.63005628,
+   "buying": 2.63546279,
+   "selling": 2.63546279,
    "source": "market"
   },
   "PHP": {
-   "buying": 0.18570102,
-   "selling": 0.18570102,
+   "buying": 0.18597731,
+   "selling": 0.18597731,
    "source": "market"
   },
   "PKR": {
-   "buying": 0.04306818,
-   "selling": 0.04306818,
+   "buying": 0.04308116,
+   "selling": 0.04308116,
    "source": "market"
   },
   "PLN": {
-   "buying": 2.87463708,
-   "selling": 2.87463708,
+   "buying": 2.87653895,
+   "selling": 2.87653895,
    "source": "market"
   },
   "POL": {
-   "buying": 0.67394528,
-   "selling": 0.67394528,
+   "buying": 0.67458176,
+   "selling": 0.67458176,
    "source": "market"
   },
   "PYG": {
-   "buying": 0.00192485,
-   "selling": 0.00192485,
+   "buying": 0.00192675,
+   "selling": 0.00192675,
    "source": "market"
   },
   "QAR": {
-   "buying": 3.2767547,
-   "selling": 3.2767547,
+   "buying": 3.27997901,
+   "selling": 3.27997901,
    "source": "market"
   },
   "RON": {
-   "buying": 2.38305174,
-   "selling": 2.38305174,
+   "buying": 2.38452917,
+   "selling": 2.38452917,
    "source": "market"
   },
   "RSD": {
-   "buying": 0.10822745,
-   "selling": 0.10822745,
+   "buying": 0.10828136,
+   "selling": 0.10828136,
    "source": "market"
   },
   "RUB": {
-   "buying": 0.14436681,
-   "selling": 0.14436681,
+   "buying": 0.14457762,
+   "selling": 0.14457762,
    "source": "market"
   },
   "RWF": {
-   "buying": 0.00806387,
-   "selling": 0.00806387,
+   "buying": 0.00806842,
+   "selling": 0.00806842,
    "source": "market"
   },
   "SAR": {
-   "buying": 3.18066158,
-   "selling": 3.18066158,
+   "buying": 3.18369946,
+   "selling": 3.18369946,
    "source": "market"
   },
   "SBD": {
-   "buying": 1.45249611,
-   "selling": 1.45249611,
+   "buying": 1.45575241,
+   "selling": 1.45575241,
    "source": "market"
   },
   "SCR": {
-   "buying": 0.82041185,
-   "selling": 0.82041185,
+   "buying": 0.82034454,
+   "selling": 0.82034454,
    "source": "market"
   },
   "SDG": {
-   "buying": 0.01987163,
-   "selling": 0.01987163,
+   "buying": 0.0198906,
+   "selling": 0.0198906,
    "source": "market"
   },
   "SEK": {
@@ -739,83 +739,83 @@
    "source": "bog"
   },
   "SGD": {
-   "buying": 9.16758343,
-   "selling": 9.16758343,
+   "buying": 9.17852226,
+   "selling": 9.17852226,
    "source": "market"
   },
   "SHP": {
-   "buying": 15.24576168,
-   "selling": 15.24576168,
+   "buying": 15.26018617,
+   "selling": 15.26018617,
    "source": "market"
   },
   "SLE": {
-   "buying": 0.50797521,
-   "selling": 0.50797521,
+   "buying": 0.50763998,
+   "selling": 0.50763998,
    "source": "market"
   },
   "SNX": {
-   "buying": 1.35720199,
-   "selling": 1.35720199,
+   "buying": 1.35852953,
+   "selling": 1.35852953,
    "source": "market"
   },
   "SOL": {
-   "buying": 694.73391691,
-   "selling": 694.73391691,
+   "buying": 705.36784933,
+   "selling": 705.36784933,
    "source": "market"
   },
   "SOS": {
-   "buying": 0.02089558,
-   "selling": 0.02089558,
+   "buying": 0.02091569,
+   "selling": 0.02091569,
    "source": "market"
   },
   "SRD": {
-   "buying": 0.31932558,
-   "selling": 0.31932558,
+   "buying": 0.31965222,
+   "selling": 0.31965222,
    "source": "market"
   },
   "SSP": {
-   "buying": 0.00196971,
-   "selling": 0.00196971,
+   "buying": 0.00197165,
+   "selling": 0.00197165,
    "source": "market"
   },
   "STN": {
-   "buying": 0.52053511,
-   "selling": 0.52053511,
+   "buying": 0.52077909,
+   "selling": 0.52077909,
    "source": "market"
   },
   "SUI": {
-   "buying": 6.81802686,
-   "selling": 6.81802686,
+   "buying": 6.82454105,
+   "selling": 6.82454105,
    "source": "market"
   },
   "SVC": {
-   "buying": 1.36377274,
-   "selling": 1.36377274,
+   "buying": 1.36653092,
+   "selling": 1.36653092,
    "source": "market"
   },
   "SYP": {
-   "buying": 0.0976925,
-   "selling": 0.0976925,
+   "buying": 0.09779377,
+   "selling": 0.09779377,
    "source": "market"
   },
   "SZL": {
-   "buying": 0.66992698,
-   "selling": 0.66992698,
+   "buying": 0.67168189,
+   "selling": 0.67168189,
    "source": "market"
   },
   "THB": {
-   "buying": 0.34991952,
-   "selling": 0.34991952,
+   "buying": 0.35061884,
+   "selling": 0.35061884,
    "source": "market"
   },
   "TJS": {
-   "buying": 1.28794611,
-   "selling": 1.28794611,
+   "buying": 1.29102223,
+   "selling": 1.29102223,
    "source": "market"
   },
   "TMT": {
-   "buying": 3.40785169,
-   "selling": 3.40785169,
+   "buying": 3.41110656,
+   "selling": 3.41110656,
    "source": "market"
   },
   "TND": {
@@ -824,43 +824,43 @@
    "source": "market"
   },
   "TOP": {
-   "buying": 4.84308408,
-   "selling": 4.84308408,
+   "buying": 4.84754472,
+   "selling": 4.84754472,
    "source": "market"
   },
   "TRY": {
-   "buying": 0.23167454,
-   "selling": 0.23167454,
+   "buying": 0.23179268,
+   "selling": 0.23179268,
    "source": "market"
   },
   "TTD": {
-   "buying": 1.7624251,
-   "selling": 1.7624251,
+   "buying": 1.76416626,
+   "selling": 1.76416626,
    "source": "market"
   },
   "TWD": {
-   "buying": 0.36026948,
-   "selling": 0.36026948,
+   "buying": 0.36081544,
+   "selling": 0.36081544,
    "source": "market"
   },
   "TZS": {
-   "buying": 0.00428009,
-   "selling": 0.00428009,
+   "buying": 0.00427789,
+   "selling": 0.00427789,
    "source": "market"
   },
   "UAH": {
-   "buying": 0.26443134,
-   "selling": 0.26443134,
+   "buying": 0.26516055,
+   "selling": 0.26516055,
    "source": "market"
   },
   "UGX": {
-   "buying": 0.00275164,
-   "selling": 0.00275164,
+   "buying": 0.00275399,
+   "selling": 0.00275399,
    "source": "market"
   },
   "UNI": {
-   "buying": 51.81884133,
-   "selling": 51.81884133,
+   "buying": 51.86991027,
+   "selling": 51.86991027,
    "source": "market"
   },
   "USD": {
@@ -869,78 +869,78 @@
    "source": "bog"
   },
   "USDC": {
-   "buying": 11.92406754,
-   "selling": 11.92406754,
+   "buying": 11.93573799,
+   "selling": 11.93573799,
    "source": "market"
   },
   "USDT": {
-   "buying": 11.911001,
-   "selling": 11.911001,
+   "buying": 11.92264587,
+   "selling": 11.92264587,
    "source": "market"
   },
   "UYU": {
-   "buying": 0.28790234,
-   "selling": 0.28790234,
+   "buying": 0.28826751,
+   "selling": 0.28826751,
    "source": "market"
   },
   "UZS": {
-   "buying": 0.00098972,
-   "selling": 0.00098972,
+   "buying": 0.00099093,
+   "selling": 0.00099093,
    "source": "market"
   },
   "VES": {
-   "buying": 0.01260112,
-   "selling": 0.01260112,
+   "buying": 0.01260986,
+   "selling": 0.01260986,
    "source": "market"
   },
   "VND": {
-   "buying": 0.00045746,
-   "selling": 0.00045746,
+   "buying": 0.0004581,
+   "selling": 0.0004581,
    "source": "market"
   },
   "VUV": {
-   "buying": 0.09750105,
-   "selling": 0.09750105,
+   "buying": 0.09759525,
+   "selling": 0.09759525,
    "source": "market"
   },
   "WST": {
-   "buying": 4.20928568,
-   "selling": 4.20928568,
+   "buying": 4.21354233,
+   "selling": 4.21354233,
    "source": "market"
   },
   "XAF": {
-   "buying": 0.01944012,
-   "selling": 0.01944012,
+   "buying": 0.01945109,
+   "selling": 0.01945109,
    "source": "market"
   },
   "XAG": {
-   "buying": 493.46163336,
-   "selling": 493.46163336,
+   "buying": 495.54013875,
+   "selling": 495.54013875,
    "source": "market"
   },
   "XAU": {
-   "buying": 42907.40581824,
-   "selling": 42907.40581824,
+   "buying": 43107.16441073,
+   "selling": 43107.16441073,
    "source": "market"
   },
   "XCD": {
-   "buying": 4.37024736,
-   "selling": 4.37024736,
+   "buying": 4.37464456,
+   "selling": 4.37464456,
    "source": "market"
   },
   "XCG": {
-   "buying": 6.63173951,
-   "selling": 6.63173951,
+   "buying": 6.63790242,
+   "selling": 6.63790242,
    "source": "market"
   },
   "XDR": {
-   "buying": 15.84710711,
-   "selling": 15.84710711,
+   "buying": 15.85841606,
+   "selling": 15.85841606,
    "source": "market"
   },
   "XLM": {
-   "buying": 1.37223152,
-   "selling": 1.37223152,
+   "buying": 1.3735509,
+   "selling": 1.3735509,
    "source": "market"
   },
   "XOF": {
@@ -949,33 +949,33 @@
    "source": "bog"
   },
   "XPD": {
-   "buying": 10854.2277217,
-   "selling": 10854.2277217,
+   "buying": 10998.92210563,
+   "selling": 10998.92210563,
    "source": "market"
   },
   "XPF": {
-   "buying": 0.10674181,
-   "selling": 0.10674181,
+   "buying": 0.1068456,
+   "selling": 0.1068456,
    "source": "market"
   },
   "XPT": {
-   "buying": 15679.3878767,
-   "selling": 15679.3878767,
+   "buying": 16040.55051169,
+   "selling": 16040.55051169,
    "source": "market"
   },
   "XRP": {
-   "buying": 8.97907875,
-   "selling": 8.97907875,
+   "buying": 9.07194049,
+   "selling": 9.07194049,
    "source": "market"
   },
   "XTZ": {
-   "buying": 2.20867568,
-   "selling": 2.20867568,
+   "buying": 2.2108242,
+   "selling": 2.2108242,
    "source": "market"
   },
   "YER": {
-   "buying": 0.05044747,
-   "selling": 0.05044747,
+   "buying": 0.05050454,
+   "selling": 0.05050454,
    "source": "market"
   },
   "ZAR": {
@@ -984,20 +984,20 @@
    "source": "bog"
   },
   "ZEC": {
-   "buying": 8511.36266916,
-   "selling": 8511.36266916,
+   "buying": 8520.06475249,
+   "selling": 8520.06475249,
    "source": "market"
   },
   "ZMW": {
-   "buying": 0.52968907,
-   "selling": 0.52968907,
+   "buying": 0.52896059,
+   "selling": 0.52896059,
    "source": "market"
   },
   "ZWG": {
-   "buying": 0.44832997,
-   "selling": 0.44832997,
+   "buying": 0.44875247,
+   "selling": 0.44875247,
    "source": "market"
   }
  },
- "updated_at": "2026-12-24T03:25:09+00:00"
+ "updated_at": "2026-12-24T11:38:57+00:00"
 }
